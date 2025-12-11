@@ -1,17 +1,17 @@
 .gridContainer {
-    background-color: rgb(24, 21, 35);
-    color: white;
+    background-color: rgb(41, 39, 50);
+    color: #FAFAF5;
     background-size: cover;
     text-align: center;
-    margin: 0;
     display: grid;
     grid-template-columns:  auto;
     grid-template-rows: auto;
     max-width: 100%;
-    max-height: 100%;
-    
-    
+    min-height: 100%;
+    margin:  0 auto;
+    padding: 0 15px;
     box-sizing: border-box;
+    font-weight: 500;
     
     
 }
@@ -23,29 +23,33 @@
     
     background-color:rgb(38, 49, 73);
     min-height: 100vh;
-    background-image: url("world_concept1.png");
-    box-sizing: border-box;
-    background-position: content;
+    background-image: url("img/world_concept1.png");background-position: content;
     background-size:cover;
     background-repeat: no-repeat;
+    box-sizing: border-box;
     font-family: 'Bebas Neue', sans-serif; 
+    font-weight: 700;
 }
 
 header {
     
     
-    background: linear-gradient(to top, rgb(195, 201, 215), rgba(0, 0, 0, 0.9) 100%);
-    padding: 10px;
+    
     font-style: normal;
-    height: 200px;
+    height: 256px;
     font-size: 3rem;
     position: relative;
     font-family: 'Bebas Neue', sans-serif;
-    
+    background-image: url("img/bannerLogo.png");
+    background-position: left;
+    background-size: cover;
+    background-repeat: no-repeat;
     width: 100%;
     justify-content: space-around;
-    gap: 30px;
+    /* background: linear-gradient(to top, rgba(195, 201, 215, 1) 0%, rgba(0, 0, 0, 0.9) 100%); */
+
 }
+
 /* aside {
     background-color:darkgrey;
     background-size: cover;
@@ -58,11 +62,12 @@ header {
 } */
 
 main {
-    min-height: 100vh;
     
+    min-height: 100vh;
+    /* box-shadow: 100px 500px rgba(195, 201, 215 0.9); */
     padding: 10px;
     width: 100%;
-    font-family: 'Bebas Neue', sans-serif;  
+    font-family: 'Roboto', sans-serif;  
     background: linear-gradient(to top, rgb(0, 0, 0), rgba(24, 33, 51, 0.8) 50%, rgb(195, 201, 215) 100%);
     font-size: 50px;
 }
@@ -78,3 +83,26 @@ footer {
     font-size: 50px;
 
 }
+ .text {
+    text-overflow: clip;
+    padding: 15px;
+    text-align: center;
+    font-size: 1.5rem;
+    text-shadow: 2px 3px 4px rgba(24, 33, 51, 0.8);
+ }
+
+ #inputBox {
+    padding: 0 15px;
+    width: 80%;
+    max-height: 50%;
+    height: 30%;
+    display: flex;
+    justify-content: center;
+ }
+ #inputText {
+    padding: 0 15px;
+    width: 80%;
+    max-height: 50%;
+    height: 30%;
+    justify-items: start;
+ }
