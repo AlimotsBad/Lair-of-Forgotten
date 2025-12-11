@@ -1,1 +1,1 @@
-Сайт игры Lair of Forgotten
+ Lair of Forgotten
