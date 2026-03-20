@@ -13,8 +13,7 @@
     box-sizing: border-box;
     font-weight: 500;
     
-    
-}
+    }
 
 .flexContainer {
     display: flex;
@@ -31,10 +30,114 @@
     font-weight: 700;
 }
 
-header {
+.headerTitle {
+    font-style: normal;
+    height: 256px;
+    font-size: 5rem;
+    position: relative;
+    font-family: 'Bebas Neue', sans-serif;
+    /* background-image: url("img/bannerLogo.png");
+    background-position: left;
+    background-size: cover;
+    background-repeat: no-repeat; */
+    width: 100%;
+    justify-content: space-around;
+    /* background: linear-gradient(to top, rgba(195, 201, 215, 1) 0%, rgba(0, 0, 0, 0.9) 100%); */
+    background-color: #113349;
+    display: flex;
+    flex-direction: column;
+}
+.pTuning {
+   margin-top: 10px; 
+}
+
+/* aside {
+    background-color:darkgrey;
+    background-size: cover;
+    background-position: center;
+    text-justify: auto;
+    padding-top: 60px;
+    border: 1px solid darkblue;
+    background-color:rgb(38, 49, 73);
+
+} */
+
+.mainTitle {
     
+    min-height: 100vh;
+    /* box-shadow: 100px 500px rgba(195, 201, 215 0.9); */
+    padding: 10px;
+    width: 100%;
+    font-family: 'Roboto', sans-serif;  
+    /* background: linear-gradient(to top, rgb(0, 0, 0), rgba(24, 33, 51, 0.8) 50%, rgb(195, 201, 215) 100%); */
+    font-size: 50px;
     
+}
+
+footer {
+    margin-bottom: 0px;
+    border: 1px solid black;
+    padding: 10px;
+    height: 200px;
+    /* background-color: rgb(18, 26, 42) */
+    background: linear-gradient(to bottom, rgb(0, 0, 0), rgba(0, 0, 0, 0.9) 100%);
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 50px;
+    background-color: #113349;
+
+}
+
+.text {
+    text-overflow: clip;
+    padding: 15px;
+    text-align: center;
+    font-size: 1.5rem;
+    text-shadow: 2px 3px 4px rgba(24, 33, 51, 0.8);
+}
+
+ #inputBox {
+    padding: 0 15px;
+    width: 80%;
+    max-height: 50%;
+    height: 30%;
+    display: flex;
+    justify-content: center;
+}
+
+#inputText {
+    padding: 0 15px;
+    width: 80%;
+    max-height: 50%;
+    height: 30%;
+    justify-items: start;
+}
+
+.flexContainerMain {
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+    background-color:rgb(0, 0, 0);
+    min-height: 100vh;
+    background-image: url("img/gg_logo\ 3.png");background-position: content;
+    background-size:contain;
+    background-repeat: no-repeat;
+    box-sizing: border-box;
+    font-family: 'Bebas Neue', sans-serif; 
+    font-weight: 700;
+}
+
+.mainOther {
     
+    min-height: 100vh;
+    /* box-shadow: 100px 500px rgba(195, 201, 215 0.9); */
+    padding: 10px;
+    width: 100%;
+    font-family: 'Roboto', sans-serif;  
+    background: linear-gradient(to top, rgb(0, 0, 0), rgba(24, 33, 51, 0.8) 50%, rgb(195, 201, 215) 100%);
+    font-size: 50px;
+}
+
+.headerOther {
     font-style: normal;
     height: 256px;
     font-size: 3rem;
@@ -50,59 +153,23 @@ header {
 
 }
 
-/* aside {
-    background-color:darkgrey;
-    background-size: cover;
-    background-position: center;
-    text-justify: auto;
-    padding-top: 60px;
-    border: 1px solid darkblue;
-    background-color:rgb(38, 49, 73);
+.navContainer {
+    margin-bottom: 0;
+    font-size: 3rem;
+    color: #FAFAF5;
+}
 
-} */
-
-main {
+a {
+    text-decoration: none;
+    color: #FAFAF5;
     
-    min-height: 100vh;
-    /* box-shadow: 100px 500px rgba(195, 201, 215 0.9); */
-    padding: 10px;
-    width: 100%;
-    font-family: 'Roboto', sans-serif;  
-    background: linear-gradient(to top, rgb(0, 0, 0), rgba(24, 33, 51, 0.8) 50%, rgb(195, 201, 215) 100%);
-    font-size: 50px;
 }
 
-footer {
-    margin-bottom: 0px;
-    border: 1px solid black;
-    padding: 10px;
-    height: 200px;
-    /* background-color: rgb(18, 26, 42) */
-    background: linear-gradient(to bottom, rgb(0, 0, 0), rgba(0, 0, 0, 0.9) 100%);
-    font-family: 'Bebas Neue', sans-serif;
-    font-size: 50px;
-
+.pTuning {
+   margin-top: 10px;
+   font-size: 5rem; 
 }
- .text {
-    text-overflow: clip;
-    padding: 15px;
-    text-align: center;
-    font-size: 1.5rem;
-    text-shadow: 2px 3px 4px rgba(24, 33, 51, 0.8);
- }
+a:hover {
+    color: antiquewhite;
+}
 
- #inputBox {
-    padding: 0 15px;
-    width: 80%;
-    max-height: 50%;
-    height: 30%;
-    display: flex;
-    justify-content: center;
- }
- #inputText {
-    padding: 0 15px;
-    width: 80%;
-    max-height: 50%;
-    height: 30%;
-    justify-items: start;
- }
