@@ -1,162 +1,132 @@
-.gridContainer {
-    background-color: rgb(41, 39, 50);
-    color: #FAFAF5;
-    background-size: cover;
-    text-align: center;
-    display: grid;
-    grid-template-columns:  auto;
-    grid-template-rows: auto;
-    max-width: 100%;
-    min-height: 100%;
-    margin:  0 auto;
-    padding: 0 15px;
-    box-sizing: border-box;
-    font-weight: 500;
-    
-    }
-
-.flexContainer {
-    display: flex;
-    flex-direction: column;
-    overflow-x: hidden;
-    
-    background-color:rgb(38, 49, 73);
-    min-height: 100vh;
-    background-image: url("img/world_concept1.png");background-position: content;
-    background-size:cover;
-    background-repeat: no-repeat;
-    box-sizing: border-box;
-    font-family: 'Bebas Neue', sans-serif; 
-    font-weight: 700;
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
 }
 
-.headerTitle {
+/**
+  Убираем внутренние отступы слева тегам списков,
+  у которых есть атрибут class
+ */
+:where(ul, ol):where([class]) {
+  padding-left: 0;
+}
+
+/**
+  Убираем внешние отступы body и двум другим тегам,
+  у которых есть атрибут class
+ */
+body,
+:where(blockquote, figure):where([class]) {
+  margin: 0;
+}
+
+/**
+  Убираем внешние отступы вертикали нужным тегам,
+  у которых есть атрибут class
+ */
+:where(
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  p,
+  ul,
+  ol,
+  dl
+):where([class]) {
+  margin-block: 0;
+}
+
+:where(dd[class]) {
+  margin-left: 0;
+}
+
+/**
+  Убираем стандартный маркер маркированному списку,
+  у которого есть атрибут class
+ */
+:where(ul[class]) {
+  list-style: none;
+}
+
+/**
+  Упрощаем работу с изображениями
+ */
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/**
+  Наследуем свойства шрифт для полей ввода
+ */
+input,
+textarea,
+select,
+button {
+  font: inherit;
+}
+
+html {
+  /**
+    Пригодится в большинстве ситуаций
+    (когда, например, нужно будет "прижать" футер к низу сайта)
+   */
+  height: 100%;
+  /**
+    Плавный скролл
+   */
+  scroll-behavior: smooth;
+}
+    
+.headerOthers {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
     font-style: normal;
-    height: 256px;
-    font-size: 5rem;
-    position: relative;
-    font-family: 'Bebas Neue', sans-serif;
-    /* background-image: url("img/bannerLogo.png");
-    background-position: left;
-    background-size: cover;
-    background-repeat: no-repeat; */
-    width: 100%;
-    justify-content: space-around;
-    /* background: linear-gradient(to top, rgba(195, 201, 215, 1) 0%, rgba(0, 0, 0, 0.9) 100%); */
-    background-color: #113349;
-    display: flex;
-    flex-direction: column;
-}
-.pTuning {
-   margin-top: 10px; 
-}
-
-/* aside {
-    background-color:darkgrey;
-    background-size: cover;
-    background-position: center;
-    text-justify: auto;
-    padding-top: 60px;
-    border: 1px solid darkblue;
-    background-color:rgb(38, 49, 73);
-
-} */
-
-.mainTitle {
-    
-    min-height: 100vh;
-    /* box-shadow: 100px 500px rgba(195, 201, 215 0.9); */
-    padding: 10px;
-    width: 100%;
-    font-family: 'Roboto', sans-serif;  
-    /* background: linear-gradient(to top, rgb(0, 0, 0), rgba(24, 33, 51, 0.8) 50%, rgb(195, 201, 215) 100%); */
-    font-size: 50px;
-    
-}
-
-footer {
-    margin-bottom: 0px;
-    border: 1px solid black;
-    padding: 10px;
-    height: 200px;
-    /* background-color: rgb(18, 26, 42) */
-    background: linear-gradient(to bottom, rgb(0, 0, 0), rgba(0, 0, 0, 0.9) 100%);
-    font-family: 'Bebas Neue', sans-serif;
-    font-size: 50px;
-    background-color: #113349;
-
-}
-
-.text {
-    text-overflow: clip;
-    padding: 15px;
-    text-align: center;
-    font-size: 1.5rem;
-    text-shadow: 2px 3px 4px rgba(24, 33, 51, 0.8);
-}
-
- #inputBox {
-    padding: 0 15px;
-    width: 80%;
-    max-height: 50%;
-    height: 30%;
-    display: flex;
-    justify-content: center;
-}
-
-#inputText {
-    padding: 0 15px;
-    width: 80%;
-    max-height: 50%;
-    height: 30%;
-    justify-items: start;
-}
-
-.flexContainerMain {
-    display: flex;
-    flex-direction: column;
-    overflow-x: hidden;
-    background-color:rgb(0, 0, 0);
-    min-height: 100vh;
-    background-image: url("img/gg_logo\ 3.png");background-position: content;
-    background-size:contain;
-    background-repeat: no-repeat;
-    box-sizing: border-box;
-    font-family: 'Bebas Neue', sans-serif; 
-    font-weight: 700;
-}
-
-.mainOther {
-    
-    min-height: 100vh;
-    /* box-shadow: 100px 500px rgba(195, 201, 215 0.9); */
-    padding: 10px;
-    width: 100%;
-    font-family: 'Roboto', sans-serif;  
-    background: linear-gradient(to top, rgb(0, 0, 0), rgba(24, 33, 51, 0.8) 50%, rgb(195, 201, 215) 100%);
-    font-size: 50px;
-}
-
-.headerOther {
-    font-style: normal;
-    height: 256px;
+    height: 260px;
+    column-gap: 20px;
     font-size: 3rem;
-    position: relative;
+    width: 100%;
     font-family: 'Bebas Neue', sans-serif;
     background-image: url("img/bannerLogo.png");
-    background-position: left;
+    background-position: right center;
     background-size: cover;
     background-repeat: no-repeat;
     width: 100%;
     justify-content: space-around;
-    /* background: linear-gradient(to top, rgba(195, 201, 215, 1) 0%, rgba(0, 0, 0, 0.9) 100%); */
+    color: #FAFAF5;
+    text-align: center;
+    margin-top: 0;
+    white-space: nowrap;
+    
 
+}
+
+.pTuningOthers {
+   display: inline-flex;
+    height: 130px; 
+   margin-top: 0;
+   align-items: center;
+   text-align: center;
+   justify-content: center;
+   font-size: 4rem;
+   width: 100%;
 }
 
 .navContainer {
-    margin-bottom: 0;
-    font-size: 3rem;
+    display: flex;
+    height: 130px;
+    column-gap: 50px;
+    font-size: clamp(20px, 4vw, 40px);
     color: #FAFAF5;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    
 }
 
 a {
@@ -171,5 +141,219 @@ a {
 }
 a:hover {
     color: antiquewhite;
+}    
+
+.flexContainer {
+    display: flex;
+    flex-direction: row;
+    overflow-x: hidden;
+    justify-content: center;
+    align-items: center;
+    background-color:rgb(38, 49, 73);
+    min-height: 100vh;
+    background-image: url("img/world_concept1.png");background-position: center;
+    background-size:cover;
+    background-repeat: no-repeat;
+    box-sizing: border-box;
+    font-family: 'Bebas Neue', sans-serif; 
+    font-weight: 700;
 }
 
+.mainOther {
+    
+    min-height: 100vh;
+    box-shadow: 100px 500px rgba(195, 201, 215 0.9); 
+    padding: 10px;
+    width: 100%;
+    font-family: 'Roboto', sans-serif;  
+    background: linear-gradient(to top, rgb(0, 0, 0), rgba(24, 33, 51, 0.8) 50%, rgb(195, 201, 215) 100%);
+    font-size: 50px;
+    color: #FAFAF5;
+    justify-content: center;
+    align-items: center;
+}
+
+h1 {
+    height: 10vh;
+    width: 100%;
+    font-size: clamp(30px, 5vh, 70px);
+    text-align: center;
+}
+
+.buttonBox {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  width: 100%;
+  height: 100px;
+  justify-content: center;
+  text-shadow: 2px 3px 4px rgba(32, 51, 88, 0.8);
+
+}
+
+
+
+
+#textRedactButton {
+  display: flex;
+  justify-content: center;
+  align-items: center;  
+  width: 120px;
+    height: 40px;
+    padding: 15px;
+    text-align: center;
+    font-size: 14px;
+    border-radius: 8px;
+}
+
+ #inputBox {
+    
+    width: 100%;
+    
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+}
+
+#inputText {
+    
+    width: 90%;
+    
+    min-height: 100%;
+    
+    
+}
+
+footer {
+    margin-bottom: 0px;
+    border: 1px solid black;
+    padding: 10px;
+    height: 200px;
+    /* background-color: rgb(18, 26, 42) */
+    background: linear-gradient(to bottom, rgb(0, 0, 0), rgba(0, 0, 0, 0.9) 100%);
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 30px;
+    background-color: #113349;
+    color: #FAFAF5;
+    text-align: center;
+}
+
+.mediaContainer {
+  display: grid;
+  min-height: 80vh;
+  min-width: 80vw;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: 30px;
+  padding-top: 50px;
+  padding-bottom: 50px;
+  justify-content: center;
+  row-gap: 100px;
+  
+}
+
+.photoList {
+  
+  height: 500px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+
+.list-5 {
+  background-image: url("img/media/worldConcept2media.png");
+  
+}
+
+.list-1 {
+  background-image: url("img/media/monsterhivemedia.png");
+}
+
+.list-3 {
+  background-image: url("img/media/char4media.png");
+}
+
+.list-4 {
+  background-image: url("img/media/Face\ zero\ two\ media.png");
+}
+
+.list-2 {
+  background-image: url("img/media/world_concept_reversemedia.png");
+}
+
+.list-6 {
+  background-image: url("img/media/monsterCyborgpngmedia.png");
+}
+
+.list-7 {
+  background-image: url("img/media/citizenmedia.png");
+}
+.list-8 {
+  background-image: url("img/media/monsterSeamedia.png");
+}
+.list-9 {
+  background-image: url("img/media/nefalmedia.png");
+}
+.list-10 {
+  background-image: url("img/media/char1media.png");
+}
+.list-11 {
+  background-image: url("img/media/refggmedia.png");
+}
+.list-12 {
+  background-image: url("img/media/monsterBonepngmedia.png");
+}
+
+.hisOwnHighnest {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100vw;
+  height: 100vh;
+  background-image: url("img/shutoTreeNewexportsound.png");
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  
+}
+
+@media (max-width: 1200px ) {
+  .mediaContainer {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .pTuningOthers {
+    justify-content: flex-start;
+    padding: 30px;
+    font-size: 60px;
+  }
+
+}
+
+@media (max-width: 850px ) {
+  .mediaContainer {
+    grid-template-columns: repeat(1, 1fr);
+  }
+  .pTuningOthers {
+    font-size: 7vw;
+    
+  }
+
+}
+
+@media (max-width: 499px ) {
+  .headerOthers {
+    height: 390px;
+    
+  }
+  
+  .pTuningOthers {
+    font-size: 10vw;
+    align-items: self-start;
+    justify-content: center;
+    padding: 0;
+  }
+  .navContainer {
+    flex-direction: column;
+    height: 260px;
+    gap: 20px;
+  }
+}
